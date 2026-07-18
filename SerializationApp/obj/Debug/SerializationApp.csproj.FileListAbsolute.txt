@@ -1,0 +1,10 @@
+D:\SerializationApp\SerializationApp\bin\Debug\SerializationApp.exe.config
+D:\SerializationApp\SerializationApp\bin\Debug\SerializationApp.exe
+D:\SerializationApp\SerializationApp\bin\Debug\SerializationApp.pdb
+D:\SerializationApp\SerializationApp\bin\Debug\Newtonsoft.Json.dll
+D:\SerializationApp\SerializationApp\bin\Debug\Newtonsoft.Json.xml
+D:\SerializationApp\SerializationApp\obj\Debug\SerializationApp.csproj.AssemblyReference.cache
+D:\SerializationApp\SerializationApp\obj\Debug\SerializationApp.csproj.CoreCompileInputs.cache
+D:\SerializationApp\SerializationApp\obj\Debug\Serializ.C0000D6C.Up2Date
+D:\SerializationApp\SerializationApp\obj\Debug\SerializationApp.exe
+D:\SerializationApp\SerializationApp\obj\Debug\SerializationApp.pdb
